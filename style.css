@@ -9,22 +9,28 @@ body{
 .box{
     text-align: center;
     background-color: white;
-    width: 30%;
-    height: 350px;
-    padding: 10px;
+    width: 90%;
+    max-width: 350px;
+    height: auto;
+    padding: 25px 20px;
     border-radius: 15px;
     border: 2px solid rgb(31, 31, 94);
     box-shadow: 5px 5px 3px;
+    box-sizing: border-box;
 }
 
 .styled{
     border: 1px solid rgb(84, 84, 235);
     color: rgb(75,75,241);
     font-size: 18px;
+    padding: 8px 16px;
+    margin: 5px;
 }
 
 .button{
     background-color: rgb(34,30,246);
     color: rgb(231,230,239);
     font-size: 17px;
+    padding: 8px 16px;
+    margin: 5px;
 }
